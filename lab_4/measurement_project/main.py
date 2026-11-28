@@ -23,7 +23,7 @@ def main():
     try:
         sp = read_numbers(f'{file_path}')
         validate_numbers(sp)
-        print(calculate_average(sp), find_maximum(sp), find_minimum(sp))
+        print(len(sp), calculate_average(sp), find_maximum(sp), find_minimum(sp))
         logging.info('Program END')
 
     except FileNotFoundError:
